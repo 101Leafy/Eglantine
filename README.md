@@ -1,3 +1,5 @@
+**Official Stream: https://youtube.com/live/da-WFG3W9ZI?feature=share**
+
 <!--
 # SPDX-FileCopyrightText: Copyright 2025 Eden Emulator Project
 # SPDX-License-Identifier: GPL-3.0-or-later
